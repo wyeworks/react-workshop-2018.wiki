@@ -22,12 +22,8 @@ rails --version
 
 ### Día 1
 
-1. [Setup del proyecto]
-2. [CRUD de boards]
-3. [Estilos CSS]
-4. [Barra de navegación y layout]
-5. [Validaciones]
-6. [Mejoras al formulario de boards]
-7. [Autenticación]
-8. [Asociaciones]
-9. [Deployment en Heroku]
+1. Crear una app para el frontent con React (usand [create-react-app](https://github.com/facebook/create-react-app.git))
+
+### Día 2
+
+1. Crear una API para el backend con [Rails API](http://guides.rubyonrails.org/v5.0/api_app.html)
