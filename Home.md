@@ -22,7 +22,7 @@ rails --version
 
 ### Día 1
 
-1. Crear una app para el frontent con React (usand [create-react-app](https://github.com/facebook/create-react-app.git))
+1. Crear una app para el frontend con React (usand [create-react-app](https://github.com/facebook/create-react-app.git))
 
 ### Día 2
 
