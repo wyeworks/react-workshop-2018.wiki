@@ -23,7 +23,14 @@ rails --version
 ### Día 1
 
 1. Crear una app para el frontend con React (usand [create-react-app](https://github.com/facebook/create-react-app.git))
+2. Hacer el CRUD de Boards
+3. Hacer el CRUD de Lists
+4. Hacer el CRUD de Cards
 
 ### Día 2
 
 1. Crear una API para el backend con [Rails API](http://guides.rubyonrails.org/v5.0/api_app.html)
+2. Hacer el CRUD de Boards y remplazar el endpoint de la API en la app de React
+3. Hacer el CRUD de Lists y remplazar el endpoint de la API en la app de React
+4. Hacer el CRUD de Cards y remplazar el endpoint de la API en la app de React
+
