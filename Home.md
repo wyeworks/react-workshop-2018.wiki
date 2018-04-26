@@ -22,10 +22,19 @@ rails --version
 
 ### Día 1
 
-1. Crear una app para el frontend con React (usand [create-react-app](https://github.com/facebook/create-react-app.git))
-2. Hacer el CRUD de Boards
-3. Hacer el CRUD de Lists
-4. Hacer el CRUD de Cards
+1. Setup del proyecto
+2. Crear el componente principal
+3. Agregar estilos CSS
+4. Crear componente BoardsIndex (integrado con la api)
+5. Crear componente CreateNewBoard
+6. Agregar router
+7. Crear componente BoardShow (integrado con la api, pero sin componentes internos)
+8. Crear componente List
+9. Crear componente Card
+10. Crear componente AddList
+11. Crear componente AddCard
+12. Crear componente AddBoard
+13. Agregar tests a un componente
 
 ### Día 2
 
