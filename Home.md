@@ -22,18 +22,18 @@ rails --version
 
 ### Día 1
 
-1. Setup del proyecto
-2. Crear el componente principal
-3. Agregar estilos CSS
-4. Crear componente BoardsIndex (integrado con la api)
-5. Crear componente CreateNewBoard
-6. Agregar router
-7. Crear componente BoardShow (integrado con la api, pero sin componentes internos)
-8. Crear componente List
-9. Crear componente Card
-10. Crear componente AddList
-11. Crear componente AddCard
-12. Crear componente AddBoard
+1.  Setup del proyecto
+2.  Crear el componente principal                                                    [WyeTrello]
+3.  Agregar estilos CSS
+4.  Crear componente BoardsIndex (integrado con la api)                              [Boards]
+5.  Crear componente BoardTile                                                       [BoardTile]
+6.  Crear componente CreateNewBoard                                                  [NewBoardLink]
+7.  Agregar router
+8.  Crear componente BoardShow (integrado con la api, pero sin componentes internos) [Board]
+9.  Crear componente List                                                            [ListTile]   
+10. Crear componente Card                                                            [CardTile]
+11. Crear componente AddList                                                         [NewListLink]
+12. Crear componente AddBoard                                                        [NewBoard]    
 13. Agregar tests a un componente
 
 ### Día 2
