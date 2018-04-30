@@ -28,7 +28,7 @@ rails --version
 4.  [Crear componente BoardsIndex](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Agregar-componente-para-mostrar-todos-boards) (integrado con la api)                              [Boards]
 5.  [Crear componente BoardTile](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Agregar-componente-para-mostrar-el-preview-de-un-board)                                                       [BoardTile]
 6.  [Crear componente CreateNewBoard](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Agregar-componente-para-enlazar-al-usuario-a-la-creaci%C3%B3n-de-un-board)                                                  [NewBoardLink]
-7.  Agregar router
+7.  [Agregar router](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
 8.  Crear componente BoardShow (integrado con la api, pero sin componentes internos) [Board]
 9.  Crear componente List                                                            [ListTile]   
 10. Crear componente Card                                                            [CardTile]
