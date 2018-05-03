@@ -22,7 +22,7 @@ rails --version
 
 ### Día 1
 
-1.  Setup del proyecto
+1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/1.-Setup-del-Proyecto)
 2.  Crear el componente principal                                                    [WyeTrello]
 3.  Agregar estilos CSS
 4.  [Crear componente BoardsIndex](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Agregar-componente-para-mostrar-todos-boards) (integrado con la api)                              [Boards]
