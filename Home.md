@@ -23,8 +23,8 @@ rails --version
 ### Día 1
 
 1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/1.-Setup-del-Proyecto)
-2.  Crear el componente principal
-3.  [Crear componente BoardsIndex](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Agregar-componente-para-mostrar-todos-boards) (integrado con la api)                              [Boards]
+2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/2.-Layout-de-la-aplicaci%C3%B3n)
+3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/3.-Listado-de-boards)
 4.  [Crear componente BoardTile](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Agregar-componente-para-mostrar-el-preview-de-un-board)                                                       [BoardTile]
 5.  [Crear componente CreateNewBoard](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Agregar-componente-para-enlazar-al-usuario-a-la-creaci%C3%B3n-de-un-board)                                                  [NewBoardLink]
 6.  [Agregar router](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
