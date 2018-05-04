@@ -26,7 +26,7 @@ rails --version
 2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/2.-Layout-de-la-aplicaci%C3%B3n)
 3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/3.-Listado-de-boards)
 4.  [Componentizar el listado de boards](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Componentizar-el-listado-de-boards)        
-5.  [Agregar router](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
+5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
 6.  Crear componente BoardShow (integrado con la api, pero sin componentes internos) [Board]
 7.  Crear componente List                                                            [ListTile]   
 8. Crear componente Card                                                            [CardTile]
