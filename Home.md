@@ -27,7 +27,7 @@ rails --version
 3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/3.-Listado-de-boards)
 4.  [Componentizar el listado de boards](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Componentizar-el-listado-de-boards)        
 5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Navegaci%C3%B3n)
-6.  [Vista de un Board]()
+6.  [Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Vista-de-un-board)
 7.  Crear componente List                                                            [ListTile]   
 8. Crear componente Card                                                            [CardTile]
 9. Crear componente AddList                                                         [NewListLink]
