@@ -25,16 +25,14 @@ rails --version
 1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/1.-Setup-del-Proyecto)
 2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/2.-Layout-de-la-aplicaci%C3%B3n)
 3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/3.-Listado-de-boards)
-4.  [Componentizar el listado de boards]()
-4.1.  [Crear componente BoardTile](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Agregar-componente-para-mostrar-el-preview-de-un-board)                                                       [BoardTile]
-4.2.  [Crear componente CreateNewBoard](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Agregar-componente-para-enlazar-al-usuario-a-la-creaci%C3%B3n-de-un-board)                                                  [NewBoardLink]
-6.  [Agregar router](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
-7.  Crear componente BoardShow (integrado con la api, pero sin componentes internos) [Board]
-8.  Crear componente List                                                            [ListTile]   
-9. Crear componente Card                                                            [CardTile]
-10. Crear componente AddList                                                         [NewListLink]
-11. Crear componente AddBoard                                                        [NewBoard]    
-12. Agregar tests a un componente
+4.  [Componentizar el listado de boards]()        
+5.  [Agregar router](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Agregamos-react-router)
+6.  Crear componente BoardShow (integrado con la api, pero sin componentes internos) [Board]
+7.  Crear componente List                                                            [ListTile]   
+8. Crear componente Card                                                            [CardTile]
+9. Crear componente AddList                                                         [NewListLink]
+10. Crear componente AddBoard                                                        [NewBoard]    
+11. Agregar tests a un componente
 
 ### Día 2
 
