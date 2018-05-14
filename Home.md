@@ -29,7 +29,7 @@ rails --version
 5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Navegaci%C3%B3n)
 6.  [Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Vista-de-un-board)
 7.  [Componentizar las listas](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Componentizar-las-listas)
-8. [Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Componentizar-las-listas)
+8. [Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/8.-Componentizar-las-tarjetas)
 9. Crear componente AddList                                                         [NewListLink]
 10. Crear componente AddBoard                                                        [NewBoard]    
 11. Agregar tests a un componente
