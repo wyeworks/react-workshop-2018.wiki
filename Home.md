@@ -31,7 +31,7 @@ rails --version
 7.  [Componentizar las listas](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Componentizar-las-listas)
 8. [Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/8.-Componentizar-las-tarjetas)
 9. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/9.-Creaci%C3%B3n-de-listas)
-10. [Creación de un board]()
+10. [Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/10.-Creaci%C3%B3n-de-un-board)
 11. Agregar tests a un componente
 
 ### Día 2
