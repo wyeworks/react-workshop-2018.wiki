@@ -22,15 +22,15 @@ rails --version
 
 ### Día 1
 
-1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/1.-Setup-del-Proyecto)
-2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/2.-Layout-de-la-aplicaci%C3%B3n)
-3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/3.-Listado-de-boards)
-4.  [Componentizar el listado de boards](https://github.com/wyeworks/react-workshop-2018/wiki/4.-Componentizar-el-listado-de-boards)        
-5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/5.-Navegaci%C3%B3n)
-6.  [Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/6.-Vista-de-un-board)
-7.  [Componentizar las listas](https://github.com/wyeworks/react-workshop-2018/wiki/7.-Componentizar-las-listas)
-8. [Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/8.-Componentizar-las-tarjetas)
-9. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/9.-Creaci%C3%B3n-de-listas)
+1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/01.-Setup-del-Proyecto)
+2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/02.-Layout-de-la-aplicaci%C3%B3n)
+3.  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/03.-Listado-de-boards)
+4.  [Componentizar el listado de boards](https://github.com/wyeworks/react-workshop-2018/wiki/04.-Componentizar-el-listado-de-boards)        
+5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/05.-Navegaci%C3%B3n)
+6.  [Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/06.-Vista-de-un-board)
+7.  [Componentizar las listas](https://github.com/wyeworks/react-workshop-2018/wiki/07.-Componentizar-las-listas)
+8. [Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/08.-Componentizar-las-tarjetas)
+9. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/09.-Creaci%C3%B3n-de-listas)
 10. [Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/10.-Creaci%C3%B3n-de-un-board)
 11. [Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/11.-Agregar-tests)
 
