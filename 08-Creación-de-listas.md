@@ -73,7 +73,7 @@ render() {
     <div className="NewList">
 
       // ###### Agregar: COMIENZO bloque
-      <div>
+      <div className="NewList-adding-list">
         <form>
           <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
           <div className="NewList-controls">
