@@ -92,45 +92,59 @@ render() {
 
 Ahora, vamos a actualizar nuestro componente para que se muestre o el formulario de agregar una nueva lista, o el link que habilitaría dicho formulario. Para esto, definiremos una propiedad en nuestro componente para indicar si se está agregando o no una nueva lista:
 
-```diff
+```jsx
 class NewList extends Component {
-+  constructor(props) {
-+    super(props);
-+    this.state = {
-+      addingList: false,
-+      newListName: ''
-+    };
-+  }
-+
-+  toggleAddList = () => {
-+    this.setState(prevState => ({
-+      addingList: !prevState.addingList
-+    }));
-+  }
-+
-   render() {
-     return (
--      <div className="NewList">
-+      <div className={`NewList ${ this.state.addingList ? 'NewList-adding-list' : '' }`}>
-+        {
-+          this.state.addingList ?
-             <div>
-               <form>
-                 <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
-                 <div className="NewList-controls">
-                   <input className="NewList-button" type="submit" value="Save"/>
--                  <div className="NewList-close"></div>
-+                  <div className="NewList-close" onClick={this.toggleAddList}></div>
-                 </div>
-               </form>
-             </div>
-+          :
--            <a className="NewList-placeholder">Add a list…</a>
-+            <a className="NewList-placeholder" onClick={this.toggleAddList}>Add a list…</a>
-+        }
-       </div>
-     );
-   }
+  // ###### Agregar: COMIENZO bloque
+  constructor(props) {
+    super(props);
+    this.state = {
+      composing: false,
+      newListName: ''
+    };
+  }
+
+  toggleComposing = () => {
+    this.setState(prevState => ({
+      composing: !prevState.composing
+    }));
+  }
+  // ###### Agregar: FIN bloque
+ 
+  render() {
+    return (
+      <div className="NewList">
+        // ###### Quitar: COMIENZO bloque
+        <div className=“NewList-adding-list”>
+          <form>
+            <input className=“NewList-input” type=“text” name=“name” placeholder=“Add a list…” autoComplete=“off”/>
+            <div className=“NewList-controls”>
+              <input className=“NewList-button” type=“submit” value=“Save”/>
+              <div className=“NewList-close”/>
+            </div>
+          </form>
+        </div>
+        
+        <a className=“NewList-placeholder”>Add a list…</a>
+        // ###### Quitar: FIN bloque
+
+        // ###### Agregar: COMIENZO bloque
+        { this.state.composing ?
+          <div className="NewList-adding-list">
+            <form>
+              <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
+              <div className="NewList-controls">
+                <input className="NewList-button" type="submit" value="Save"/>
+                <div className="NewList-close" onClick={this.toggleComposing}/>
+              </div>
+            </form>
+          </div>
+        :
+          <a className="NewList-placeholder" onClick={this.toggleComposing}>Add a list…</a>
+        }
+        // ###### Agregar: FIN bloque
+      </div>
+    );
+  }
 ```
 
 Finalmente, implementamos el método que realmente agrega la nueva lista a nuestro board, una vez presionado el botón "Save":
