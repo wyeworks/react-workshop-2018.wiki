@@ -80,11 +80,18 @@ Luego, agregamos un `<Link> a la nueva ruta en el `boards.js`:
   class Boards extends Component {
     render() {
       return (
-        // ###### Quitar: COMIENZO bloque
         <li className="NewBoardLink">
+          // ###### Quitar: COMIENZO bloque
           <a className="NewBoardLink-link">
             Create new board…
           </a>
+          // ###### Quitar: FIN bloque
+
+          // ###### Agregar: COMIENZO bloque
+          <Link className="NewBoardLink-link" to='/boards/new'>
+            Create new board…
+          </Link>
+          // ###### Agregar: FIN bloque
         </li>
       );
     }
