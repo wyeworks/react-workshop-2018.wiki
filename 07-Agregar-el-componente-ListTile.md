@@ -150,4 +150,11 @@ Probamos en el browser:
 
 ![wye-trello-board-lists](https://i.imgur.com/aSDqx1m.png)
 
+### Commit en git
+
+```bash
+git add -A
+git commit -m "Agregamos el componente ListTile"
+```
+
 [Siguiente: 7.b Agregar formulario de creación de cards](https://github.com/wyeworks/react-workshop-2018/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
