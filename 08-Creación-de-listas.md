@@ -195,8 +195,11 @@ Finalmente, implementamos el método que realmente agrega la nueva lista a nuest
       })
     });
   }
-
   // ###### Agregar: FIN bloque
+
+  render() {
+    ...
+  }
 ```
 
 Por último actualizamos la función render para manejar el submit del formulario:
