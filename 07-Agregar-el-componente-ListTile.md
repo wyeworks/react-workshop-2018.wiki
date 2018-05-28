@@ -21,33 +21,28 @@ class Board extends Component {
 
 Luego, obtenemos la información del board desde nuestra API, y actualizamos el estado del componente:
 
-```diff
+```jsx
 class Board extends Component {
   constructor(props) {
     super(props);
     this.state = { name: "", lists: [] };
     this.boardId = this.props.match.params.boardId;
   }
-+
-+ componentDidMount() {
-+   fetch(`/boards/${this.boardId}`).then(res => res.json()).then((board) => {
-+     this.setState({
-+       name: board.name,
-+       lists: board.lists
-+     });
-+   });
-+ }
-+
+
+  // ####### Agregar: COMIENZO bloque
+  componentDidMount() {
+    fetch(`/boards/${this.boardId}`).then(res => res.json()).then((board) => {
+      this.setState({
+        name: board.name,
+        lists: board.lists
+      });
+    });
+  }
+  // ####### Agregar: FIN bloque
+
   render() {
     return (
-      <div className="Board">
-        <div className="Board-content">
-          <div className="Board-header">
-            <span className="Board-header-btn">
--             Workshop
-+             {this.state.name}
-            </span>
-          </div>
+      ...
 ```
 
 ## Invocamos el futuro componente ListTile
