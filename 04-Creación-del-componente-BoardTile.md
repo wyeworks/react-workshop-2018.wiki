@@ -93,4 +93,4 @@ git commit -m "Componentizar el listado de boards"
 
 ***
 
-[Siguiente: 5. Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/05.-Navegaci%C3%B3n)
+[Siguiente: 5. Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/05-Navegaci%C3%B3n)
