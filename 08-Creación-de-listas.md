@@ -75,7 +75,7 @@ render() {
       // ###### Agregar: COMIENZO bloque
       <div className="NewList-adding-list">
         <form>
-          <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
+          <input className="NewList-input" type="text" placeholder="Add a list…" autoFocus="true"/>
           <div className="NewList-controls">
             <input className="NewList-button" type="submit" value="Save"/>
             <div className="NewList-close"/>
@@ -123,10 +123,10 @@ class NewList extends Component {
         // ###### Quitar: COMIENZO bloque
         <div className=“NewList-adding-list”>
           <form>
-            <input className=“NewList-input” type=“text” name=“name” placeholder=“Add a list…” autoComplete=“off”/>
-            <div className=“NewList-controls”>
-              <input className=“NewList-button” type=“submit” value=“Save”/>
-              <div className=“NewList-close”/>
+            <input className="NewList-input" type="text" placeholder="Add a list…" autoFocus="true"/>
+            <div className="NewList-controls">
+              <input className="NewList-button" type="submit" value="Save"/>
+              <div className="NewList-close"/>
             </div>
           </form>
         </div>
@@ -138,7 +138,7 @@ class NewList extends Component {
         { this.state.composing ?
           <div className="NewList-adding-list">
             <form>
-              <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
+              <input className="NewList-input" type="text" placeholder="Add a list…" autoFocus="true"/>
               <div className="NewList-controls">
                 <input className="NewList-button" type="submit" value="Save"/>
                 <div className="NewList-close" onClick={this.toggleComposing}/>
@@ -213,8 +213,8 @@ Por último actualizamos la función render para manejar el submit del formulari
              <div className="NewList-adding-list">
 -              <form>
 +              <form onSubmit={this.handleSubmit}>
--                <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
-+                <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off" value={this.state.newListName} onChange={this.newListNameChange}/>
+-                <input className="NewList-input" type="text" placeholder="Add a list…" autoFocus="true"/>
++                <input className="NewList-input" type="text" placeholder="Add a list…" autoFocus="true" value={this.state.newListName} onChange={this.newListNameChange}/>
                  <div className="NewList-controls">
                    <input className="NewList-button" type="submit" value="Save"/>
                    <div className="NewList-close" onClick={this.toggleComposing}></div>
