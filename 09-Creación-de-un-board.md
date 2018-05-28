@@ -31,7 +31,7 @@ export default NewBoard;
 ```
 
 
-Luego, agregamos un `<Link>` a la nueva ruta en el `boards.js`:
+Luego, agregamos un `<Link>` a la nueva ruta en el `src/components/Boards.js`:
 
 
 ```diff
@@ -39,21 +39,40 @@ Luego, agregamos un `<Link>` a la nueva ruta en el `boards.js`:
   import BoardTile from './BoardTile';
 + import { Link } from 'react-router-dom';
 
+  ...
+
   class Boards extends Component {
     render() {
       return (
-        <li className="NewBoardLink">
--          <a className="NewBoardLink-link">
-+          <Link className="NewBoardLink-link" to='/boards/new'>
-            Create new board…
--          </a>
-+          </Link>
-        </li>
+        <div className="Boards">
+          <div className="Boards-container">
+            <div className="Boards-header">
+              <div className="Boards-header-icon">
+                <span className="Boards-header-icon-member"></span>
+              </div>
+              <h3 className="Boards-header-name">Personal Boards</h3>
+            </div>
+
+            <ul className="Boards-list-container">
+              {
+                this.state.boards.map((board) => {
+                  return <BoardTile key={board.id} id={board.id} name={board.name} />
+                })
+              }
+              <li className="NewBoardLink">
+-               <a className="NewBoardLink-link">
++               <Link className="NewBoardLink-link" to='/boards/new'>
+                  Create new board…
+-               </a>
++               </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
       );
     }
-  }
-
-  export default NewBoardLink;
+    
+    ...
 ```
 
 ## Invocamos el componente NewBoard desde `App.js`:
