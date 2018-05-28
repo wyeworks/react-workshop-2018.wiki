@@ -111,19 +111,39 @@ Editamos el archivo `src/components/Board.js`, invocando el componente. Para est
 
 Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 
-```diff
-<div className="Board-canvas">
-  <div className="Board-canvas-content">
-    {
-      this.state.lists.map((list) => {
-        return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
-      })
-    }
-    <div className="NewList">
-      <a className="NewList-placeholder">Add a list…</a>
-    </div>
-  </div>
-</div>
+```jsx
+  ...
+  render() {
+    return (
+      <div className="Board">
+        <div className="Board-content">
+          <div className="Board-header">
+            <span className="Board-header-btn">
+              {this.state.name}
+            </span>
+          </div>
+
+          // ####### Agregar: COMIENZO bloque
+
+          <div className="Board-canvas">
+            <div className="Board-canvas-content">
+              {
+                this.state.lists.map((list) => {
+                  return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
+                })
+              }
+              <div className="NewList">
+                <a className="NewList-placeholder">Add a list…</a>
+              </div>
+            </div>
+          </div>
+
+          // ####### Agregar: FIN bloque
+
+        </div>
+      </div>
+    );
+  }
 ```
 
 Probamos en el browser:
