@@ -184,7 +184,7 @@ Ahora actualizamos el render:
               </button>
               <div>
 -                <input placeholder="Add board title" className="NewBoard-tile-input"/>
-+                <input placeholder="Add board title" value={this.state.title}  onChange={this.titleChange} className="NewBoard-tile-input"/>
++                <input placeholder="Add board title" className="NewBoard-tile-input" value={this.state.title} onChange={this.titleChange} />
               </div>
             </div>
             <button className="NewBoard-tile-btn" type="">Create Board</button>
