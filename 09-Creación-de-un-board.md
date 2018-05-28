@@ -279,3 +279,12 @@ git commit -m "Creacion de un board"
 ***
 
 [Siguiente: 10. Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/10-Agregar-tests)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard 96b173a
+```
