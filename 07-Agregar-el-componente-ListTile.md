@@ -158,3 +158,12 @@ git commit -m "Agregamos el componente ListTile"
 ```
 
 [Siguiente: 7.b Agregar formulario de creación de cards](https://github.com/wyeworks/react-workshop-2018/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard 2a8e107
+```
