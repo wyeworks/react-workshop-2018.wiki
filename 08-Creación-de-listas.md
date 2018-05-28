@@ -63,23 +63,27 @@ Y luego invocándolo:
 
 ## Formulario de creación de listas
 
-A continuación, vamos a agregar un formulario a nuestro board, que nos permita agregar nuevas listas al mismo.
+A continuación, vamos a agregar un formulario al componente recién creado, que nos permita agregar nuevas listas al mismo.
 
-Para ello, primero modificaremos nuestro componente para renderizar dicho formulario: 
+Para ello, primero modificaremos nuestro componente `src/components/NewList.js` de la siguiente forma: 
 
-```diff
+```jsx
 render() {
   return (
     <div className="NewList">
-+     <div>
-+       <form>
-+         <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
-+         <div className="NewList-controls">
-+           <input className="NewList-button" type="submit" value="Save"/>
-+           <div className="NewList-close"></div>
-+         </div>
-+       </form>
-+     </div>
+
+      // ###### Agregar: COMIENZO bloque
+      <div>
+        <form>
+          <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
+          <div className="NewList-controls">
+            <input className="NewList-button" type="submit" value="Save"/>
+            <div className="NewList-close"/>
+          </div>
+        </form>
+      </div>
+      // ###### Agregar: FIN bloque
+
       <a className="NewList-placeholder">Add a list…</a>
     </div>
   );
