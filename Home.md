@@ -20,8 +20,6 @@ rails --version
 
 ## Lista de pasos del workshop
 
-### Día 1
-
 1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/01-Setup-del-Proyecto)
 2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/02-Layout-de-la-aplicaci%C3%B3n)
 3.
@@ -38,11 +36,4 @@ rails --version
 8. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/08-Creaci%C3%B3n-de-listas)
 10. [Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/09-Creaci%C3%B3n-de-un-board)
 11. [Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/10-Agregar-tests)
-
-### Día 2
-
-1. Crear una API para el backend con [Rails API](http://guides.rubyonrails.org/api_app.html)
-2. Hacer el CRUD de Boards y remplazar el endpoint de la API en la app de React
-3. Hacer el CRUD de Lists y remplazar el endpoint de la API en la app de React
-4. Hacer el CRUD de Cards y remplazar el endpoint de la API en la app de React
 
