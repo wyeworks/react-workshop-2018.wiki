@@ -28,7 +28,7 @@ Para ello editamos `src/components/Board.js`, importando el componente:
 + import NewList from './NewList';
 ```
 
-Y luego, lo invocándolo:
+Y luego invocándolo:
 
 ```diff
  render() {
