@@ -278,4 +278,4 @@ git commit -m "Creación de un board"
 
 ***
 
-[Siguiente: 11. Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/11.-Agregar-tests)
+[Siguiente: 10. Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/10.-Agregar-tests)
