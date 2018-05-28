@@ -100,3 +100,12 @@ git commit -m "Navegacion"
 ***
 
 [Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/06-Vista-de-un-board)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard 208a64e
+```
