@@ -88,7 +88,7 @@ Observación: Notar como nuestro `<li>` que mencionábamos al comienzo de este p
 
 ```bash
 git add -A
-git commit -m "Agregar el componente BoardTile"
+git commit -m "Agregamos el componente BoardTile"
 ```
 
 ***
