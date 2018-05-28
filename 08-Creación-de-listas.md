@@ -1,46 +1,4 @@
-## Invocamos el futuro componente NewList
-
-Editamos el archivo `src/components/Board.js`, invocando el futuro componente. Para esto, primero debemos importar el componente:
-
-```diff
-  import React, { Component } from 'react';
-  import ListTile from './ListTile';
-+ import NewList from './NewList';
-```
-
-Y luego, lo invocamos:
-
-```diff
- render() {
-    return (
-      <div className="Board">
-        <div className="Board-content">
-          <div className="Board-header">
-            <span className="Board-header-btn">
-              {this.state.name}
-            </span>
-          </div>
-
-          <div className="Board-canvas">
-            <div className="Board-canvas-content">
-              {
-                this.state.lists.map((list) => {
-                  return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
-                })
-              }
-+             <NewList boardId={this.boardId} />
--             <div className="NewList">
--               <a className="NewList-placeholder">Add a list…</a>
--             </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  }
-```
-
-## Agregamos el componente NewList
+## Creamos el componente NewList
 
 Creamos el archivo `src/components/NewList.js`, cuyo contenido debería ser el siguiente:
 
@@ -59,6 +17,49 @@ class NewList extends Component {
 
 export default NewList;
 ```
+
+## Invocamos el componente NewList en el componente `Board`:
+
+Para ello editamos `src/components/Board.js`, importando el componente:
+
+```diff
+  import React, { Component } from 'react';
+  import ListTile from './ListTile';
++ import NewList from './NewList';
+```
+
+Y luego, lo invocándolo:
+
+```diff
+ render() {
+    return (
+      <div className="Board">
+        <div className="Board-content">
+          <div className="Board-header">
+            <span className="Board-header-btn">
+              {this.state.name}
+            </span>
+          </div>
+
+          <div className="Board-canvas">
+            <div className="Board-canvas-content">
+              {
+                this.state.lists.map((list) => {
+                  return <ListTile key={list.id} id={list.id} name={list.name} boardId={this.boardId} cards={list.cards}/>
+                })
+              }
++             <NewList boardId={this.boardId} />
+-             <div className="NewList">
+-               <a className="NewList-placeholder">Add a list…</a>
+-             </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+```
+
 
 ## Formulario de creación de listas
 
