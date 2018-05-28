@@ -12,38 +12,8 @@ class Board extends Component {
         <div className="Board-content">
           <div className="Board-header">
             <span className="Board-header-btn">
-              Workshop
+              BoardId: {this.props.match.params.boardId}
             </span>
-          </div>
-
-          <div className="Board-canvas">
-            <div className="Board-canvas-content">
-              <div className="ListTile">
-                <div className="ListTile-content">
-                  <div className="ListTile-header">
-                    <div className="ListTile-header-title">
-                      To Do
-                    </div>
-                  </div>
-                  <div className="ListTile-cards">
-                    <div className="CardTile">
-                      <div className="CardTile-details">
-                        <span className="CardTile-title">Create Wiki</span>
-                      </div>
-                    </div>
-                    <div className="CardTile">
-                      <div className="CardTile-details">
-                        <span className="CardTile-title">Setup VM</span>
-                      </div>
-                    </div>
-                  </div>
-                  <a className="ListTile-add-card">Add a card…</a>
-                </div>
-              </div>
-              <div className="NewList">
-                <a className="NewList-placeholder">Add a list…</a>
-              </div>
-            </div>
           </div>
         </div>
       </div>
