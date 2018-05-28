@@ -273,7 +273,7 @@ Probamos en el browser:
 
 ```bash
 git add -A
-git commit -m "Creación de un board"
+git commit -m "Creacion de un board"
 ```
 
 ***
