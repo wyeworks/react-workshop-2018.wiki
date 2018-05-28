@@ -154,77 +154,69 @@ class NewList extends Component {
   }
 ```
 
+🎬 Nuestro toggle debería funcionar de la siguiente manera:
+![gif-toggle-add-lists](https://i.imgur.com/0u8YrrD.gif)
+
 Finalmente, implementamos el método que realmente agrega la nueva lista a nuestro board, una vez presionado el botón "Save":
 
-```diff
+```jsx
  class NewList extends Component {
-   constructor(props) {
-     super(props);
-     this.state = {
-       addingList: false,
-       newListName: ''
-     };
-   }
+   ...
  
-   toggleAddList = () => {
-     this.setState(prevState => ({
-       addingList: !prevState.addingList
-     }));
-   }
- 
-+  newListNameChange = (e) => {
-+    this.setState({
-+      newListName: e.target.value
-+    });
-+  }
-+
-+  handleSubmit = (e) => {
-+    e.preventDefault();
-+ 
-+    fetch(`/boards/${this.props.boardId}/lists`, {
-+      method: 'POST',
-+      headers: {
-+        'Accept': 'application/json',
-+        'Content-Type': 'application/json',
-+      },
-+      body: JSON.stringify({
-+        list: {
-+          name: this.state.newListName
-+        }
-+      }),
-+    }).then((response) => {
-+      if (!response.ok) {
-+        throw Error(response.statusText);
-+      }
-+      return response;
-+    }).then((response) => {
-+      return response.json();
-+    }).then((list) => {
-+      this.toggleAddList();
-+      this.setState({newListName: ''})
-+    }).catch((error) => {
-+      console.log(error);
-+    });
-+  }
-+
+  // ###### Agregar: COMIENZA bloque
+  newListNameChange = (e) => {
+    this.setState({
+      newListName: e.target.value
+    });
+  }
+
+  handleSubmit = (e) => {
+    e.preventDefault();
+
+    fetch(`/boards/${this.props.boardId}/lists`, {
+      method: 'POST',
+      headers: {
+        'Accept': 'application/json',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        list: {
+          name: this.state.newListName
+        }
+      }),
+    }).then(res => res.json()).then((list) => {
+      this.toggleAddList();
+      this.setState({
+        composing: false,
+        newListName: ''
+      })
+    });
+  }
+
+  // ###### Agregar: FIN bloque
+```
+
+Por último actualizamos la función render para manejar el submit del formulario:
+
+```diff
    render() {
      return (
-       <div className={`NewList ${ this.state.addingList ? 'NewList-adding-list' : '' }`}>
+       <div className="NewList">
          {
            this.state.addingList ?
-             <div>
+             <div className="NewList-adding-list">
 -              <form>
 +              <form onSubmit={this.handleSubmit}>
 -                <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off"/>
 +                <input className="NewList-input" type="text" name="name" placeholder="Add a list…" autoComplete="off" value={this.state.newListName} onChange={this.newListNameChange}/>
                  <div className="NewList-controls">
                    <input className="NewList-button" type="submit" value="Save"/>
-                   <div className="NewList-close" onClick={this.toggleAddList}></div>
+                   <div className="NewList-close" onClick={this.toggleComposing}></div>
                  </div>
                </form>
              </div>
            :
-             <a className="NewList-placeholder" onClick={this.toggleAddList}>Add a list…</a>
+             <a className="NewList-placeholder" onClick={this.toggleComposing}>Add a list…</a>
          }
        </div>
      );
