@@ -150,4 +150,4 @@ Probamos en el browser:
 
 ![wye-trello-board-lists](https://i.imgur.com/aSDqx1m.png)
 
-[Siguiente: 8. Componentizar las tarjetas](https://github.com/wyeworks/react-workshop-2018/wiki/8.0-Componentizar-las-tarjetas)
+[Siguiente: 7.b Agregar formulario de creación de cards](https://github.com/wyeworks/react-workshop-2018/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
