@@ -85,10 +85,11 @@ describe('state', () => {
 
 Ahora, vamos a verificar que se renderizan los componentes correctos. Editamos `src/tests/Boards.test.js` de la siguiente manera:
 ```diff
- import Boards from './../components/Boards';
-+import BoardTile from './../components/BoardTile';
-+import NewBoardLink from './../components/NewBoardLink';
-+import { MemoryRouter } from 'react-router';
+  import React from 'react';
+  import Boards from './../components/Boards';
+  import '../../tests_setup';
++ import BoardTile from './../components/BoardTile';
++ import { MemoryRouter } from 'react-router';
 ```
 
 Agregamos el test:
