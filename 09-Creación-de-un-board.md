@@ -126,6 +126,7 @@ Actualizamos el componente `src/components/NewBoard.js` para crear un nuevo boar
 import React, { Component } from 'react';
 
 class NewBoard extends Component {
+  // ###### Agregar: COMIENZO bloque
   constructor(props) {
     super(props);
   
@@ -154,11 +155,12 @@ class NewBoard extends Component {
           name: this.state.title
         }
       }),
-    }).then(res => { res.json() }).then((board) => {
+    }).then(res => res.json()).then((board) => {
       this.props.history.push(`/boards/${board.id}`);
     });
-  }
-  
+  }  
+  // ###### Agregar: FIN bloque
+
   ...
   
   render() {
