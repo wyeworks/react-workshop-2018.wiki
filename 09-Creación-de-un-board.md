@@ -31,6 +31,31 @@ export default NewBoard;
 ```
 
 
+Luego, agregamos un `<Link>` a la nueva ruta en el `boards.js`:
+
+
+```diff
+  import React, { Component } from 'react';
+  import BoardTile from './BoardTile';
++ import { Link } from 'react-router-dom';
+
+  class Boards extends Component {
+    render() {
+      return (
+        <li className="NewBoardLink">
+-          <a className="NewBoardLink-link">
++          <Link className="NewBoardLink-link" to='/boards/new'>
+            Create new board…
+-          </a>
++          </Link>
+        </li>
+      );
+    }
+  }
+
+  export default NewBoardLink;
+```
+
 ## Invocamos el componente NewBoard desde `App.js`:
 
 Editamos el archivo `src/App.js`, importando e invocando el futuro componente. Para ello, definiremos una nueva ruta, en la cual renderizaremos el formulario de creación del board:
@@ -69,36 +94,6 @@ Editamos el archivo `src/App.js`, importando e invocando el futuro componente. P
   export default App;
 ```
 
-Luego, agregamos un `<Link> a la nueva ruta en el `boards.js`:
-
-
-```diff
-  import React, { Component } from 'react';
-  import BoardTile from './BoardTile';
-+ import { Link } from 'react-router-dom';
-
-  class Boards extends Component {
-    render() {
-      return (
-        <li className="NewBoardLink">
-          // ###### Quitar: COMIENZO bloque
-          <a className="NewBoardLink-link">
-            Create new board…
-          </a>
-          // ###### Quitar: FIN bloque
-
-          // ###### Agregar: COMIENZO bloque
-          <Link className="NewBoardLink-link" to='/boards/new'>
-            Create new board…
-          </Link>
-          // ###### Agregar: FIN bloque
-        </li>
-      );
-    }
-  }
-
-  export default NewBoardLink;
-```
 
 Probamos en el browser:
 
