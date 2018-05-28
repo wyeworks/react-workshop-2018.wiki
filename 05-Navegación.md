@@ -94,9 +94,9 @@ export default App;
 
 ```bash
 git add -A
-git commit -m "Navegación"
+git commit -m "Navegacion"
 ```
 
 ***
 
-[Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/6.0-Vista-de-un-board)
+[Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/06-Vista-de-un-board)
