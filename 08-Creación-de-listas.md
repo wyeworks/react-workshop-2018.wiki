@@ -327,4 +327,4 @@ git commit -m "Creación de listas"
 
 ***
 
-[Siguiente: 10. Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/10.-Creaci%C3%B3n-de-un-board)
+[Siguiente: 09. Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/09-Creaci%C3%B3n-de-un-board)
