@@ -61,4 +61,4 @@ git commit -m "Componentizar las tarjetas"
 
 ***
 
-[Siguiente: 9. Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/9.0-Creaci%C3%B3n-de-listas)
+[Siguiente: 9. Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/09-Creaci%C3%B3n-de-listas)
