@@ -35,5 +35,7 @@ rails --version
     * c. [Guardar la card](https://github.com/wyeworks/react-workshop-2018/wiki/07.c-Guardar-la-card)
 8. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/08-Creaci%C3%B3n-de-listas)
 
+[Desafío](https://github.com/wyeworks/react-workshop-2018/wiki/Desaf%C3%ADos)
+
 [Bonus track: Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/Bonus-track:-Agregar-tests)
 
