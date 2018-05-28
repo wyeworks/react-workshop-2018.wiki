@@ -54,7 +54,7 @@ Sustituímos el nombre del board utilizando el estado que seteamos previamente a
         <div className="Board-content">
           <div className="Board-header">
             <span className="Board-header-btn">
--             Workshop
+-             BoardId: {this.props.match.params.boardId}
 +             {this.state.name}
             </span>
           </div>
