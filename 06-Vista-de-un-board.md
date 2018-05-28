@@ -59,7 +59,7 @@ render() {
 }
 ```
 
-Luego, debemos agregar en el componente BoardTile el módulo Link de react-router-dom, para habilitar la navegación desde el mismo hacia un board:
+Luego, debemos agregar en el componente BoardTile (`src/components/BoardTile.js`) el módulo Link de react-router-dom, para habilitar la navegación desde el mismo hacia un board:
 
 ```diff
   import React, { Component } from 'react';
