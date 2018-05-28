@@ -328,3 +328,12 @@ git commit -m "Creación de listas"
 ***
 
 [Siguiente: 09. Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/09-Creaci%C3%B3n-de-un-board)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard ee3cac8
+```
