@@ -139,6 +139,12 @@ class NewBoard extends Component {
       this.props.history.push(`/boards/${board.id}`);
     });
   }
+  
+  ...
+  
+  render() {
+    ...
+  }
 ```
 
 Ahora actualizamos el render:
