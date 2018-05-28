@@ -94,3 +94,12 @@ git commit -m "Agregamos el componente BoardTile"
 ***
 
 [Siguiente: 5. Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/05-Navegaci%C3%B3n)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard 7898b8f
+```
