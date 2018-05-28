@@ -155,7 +155,7 @@ class NewList extends Component {
 ```
 
 🎬 Nuestro toggle debería funcionar de la siguiente manera:
-![gif-toggle-add-lists](https://i.imgur.com/0u8YrrD.gif)
+![gif-toggle-composing-lists](https://i.imgur.com/0u8YrrD.gif)
 
 Finalmente, implementamos el método que realmente agrega la nueva lista a nuestro board, una vez presionado el botón "Save":
 
@@ -185,7 +185,6 @@ Finalmente, implementamos el método que realmente agrega la nueva lista a nuest
         }
       }),
     }).then(res => res.json()).then((list) => {
-      this.toggleAddList();
       this.setState({
         composing: false,
         newListName: ''
@@ -285,35 +284,29 @@ Modificamos `src/components/Board.js`:
 Agregamos la siguiente línea en `src/components/NewList.js` para notificar sobre la creación de la nueva lista:
 
 ```diff
- handleSubmit = (e) => {
-   e.preventDefault();
 
-   fetch(`/boards/${this.props.boardId}/lists`, {
-     method: 'POST',
-     headers: {
-       'Accept': 'application/json',
-       'Content-Type': 'application/json',
-     },
-     body: JSON.stringify({
-       list: {
-         name: this.state.newListName
-       }
-     }),
-   }).then((response) => {
-     if (!response.ok) {
-       throw Error(response.statusText);
-     }
-     return response;
-   }).then((response) => {
-     return response.json();
-   }).then((list) => {
-+    this.props.onListCreation(list);
-     this.toggleAddList();
-     this.setState({newListName: ''})
-   }).catch((error) => {
-     console.log(error);
-   });
- }
+handleSubmit = (e) => {
+  e.preventDefault();
+
+  fetch(`/boards/${this.props.boardId}/lists`, {
+    method: 'POST',
+    headers: {
+      'Accept': 'application/json',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      list: {
+        name: this.state.newListName
+      }
+    }),
+  }).then((res) => { return res.json(); }).then((list) => {
++   this.props.onListCreation(list);
+    this.setState({
+      composing: false,
+      newListName: ''
+      })
+  });
+}
 ```
 
 ***
