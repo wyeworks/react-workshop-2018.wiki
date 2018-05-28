@@ -79,8 +79,9 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 
 Probamos en el browser:
 
-![wye-trello-boards-api](https://i.imgur.com/0y9pZRJ.png)
+![wye-trello-boards-api](https://i.imgur.com/g8IY4B5.png)
 
+Observación: Notar como nuestro `<li>` que mencionábamos al comienzo de este paso se "convirtió" en nuestro nuevo componente `BoardTile`
 ***
 
 ### Commit en git
