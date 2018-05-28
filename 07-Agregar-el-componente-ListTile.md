@@ -45,6 +45,21 @@ class Board extends Component {
       ...
 ```
 
+Sustituímos el nombre del board utilizando el estado que seteamos previamente a partir de la API
+
+```diff
+  render() {
+    return (
+      <div className="Board">
+        <div className="Board-content">
+          <div className="Board-header">
+            <span className="Board-header-btn">
+-             Workshop
++             {this.state.name}
+            </span>
+          </div>
+```
+
 ## Invocamos el futuro componente ListTile
 
 Editamos el archivo `src/components/Board.js`, invocando el futuro componente. Para esto, primero debemos importar el componente:
