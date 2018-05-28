@@ -6,47 +6,9 @@ Comenzemos por ver como está conformada nuestra aplicación actualmente:
 
 Se puede ver como cada board es simplemente un `<li>` en nuestro HTML. En este paso, nos dedicaremos a crear un nuevo componente que englobe a cada board. Al final del paso se adjunta una imágen con el resultado final.
 
-## Invocamos el futuro componente BoardTile
+## Creamos el componente BoardTile
 
-Editamos el archivo `src/components/Boards.js`, invocando el futuro componente. Para esto, primero debemos importar el componente:
-
-```diff
-  import React, { Component } from 'react';
-+ import BoardTile from './BoardTile';
-```
-
-Y luego, lo invocamos, pasándole el nombre de cada board en particular:
-
-```diff
-<ul className="Boards-list-container">
-  {
-    this.state.boards.map((board) => {
-+      return <BoardTile name={board.name} id={board.id} key={board.id} />
--      return (
--        <li className="BoardTile" key={board.id}>
--          <a className="BoardTile-link">
--            <span className="BoardTile-fade"></span>
--            <span className="BoardTile-details">
--              <span className="BoardTile-details-name">
--                {board.name}
--              </span>
--            </span>
--          </a>
--        </li>
--      )
-    })
-  }
-  <li className="NewBoardLink">
-    <a className="NewBoardLink-link">
-      Create new board…
-    </a>
-  </li>
-</ul>
-```
-
-## Agregamos el componente BoardTile
-
-Creamos el archivo `src/components/BoardTile.js`, cuyo contenido debería ser el mismo recién extraído del componente Boards:
+Creamos el archivo `src/components/BoardTile.js`, cuyo contenido debería ser:
 
 ```jsx
 import React, { Component } from 'react';
@@ -69,6 +31,50 @@ class BoardTile extends Component {
 }
 
 export default BoardTile;
+```
+
+## Invocamos el componente BoardTile desde nuestro componente `Boards.js`
+
+Editamos el archivo `src/components/Boards.js` importando el nuevo componente, para ello agregamos la siguiente línea: 
+
+```diff
+  import React, { Component } from 'react';
++ import BoardTile from './BoardTile';
+```
+
+Y luego, lo invocamos, pasándole el nombre de cada board en particular:
+
+```jsx
+<ul className="Boards-list-container">
+  {
+    this.state.boards.map((board) => {
+       // ######## Agregar: COMIENZO bloque
+       return <BoardTile name={board.name} id={board.id} key={board.id} />
+       // ######## Agregar: FIN bloque
+
+       // ######## Quitar: COMIENZO bloque
+       return (
+         <li className="BoardTile" key={board.id}>
+           <a className="BoardTile-link">
+             <span className="BoardTile-fade"></span>
+             <span className="BoardTile-details">
+               <span className="BoardTile-details-name">
+                 {board.name}
+               </span>
+             </span>
+           </a>
+         </li>
+       )
+       // ######## Quitar: FIN bloque
+
+    })
+  }
+  <li className="NewBoardLink">
+    <a className="NewBoardLink-link">
+      Create new board…
+    </a>
+  </li>
+</ul>
 ```
 
 ## Invocamos el futuro componente NewBoardLink
