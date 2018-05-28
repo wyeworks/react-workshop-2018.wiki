@@ -49,7 +49,7 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
   {
     this.state.boards.map((board) => {
       // ######## Agregar: COMIENZO bloque
-      return <BoardTile name={board.name} id={board.id} key={board.id} />
+      return <BoardTile key={board.id} id={board.id} name={board.name} />
       // ######## Agregar: FIN bloque
 
       // ######## Quitar: COMIENZO bloque
