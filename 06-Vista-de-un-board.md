@@ -87,10 +87,12 @@ render() {
  }
 ```
 
-Si ahora visitamos nuestra aplicación, e intentamos visitar un board en particular, el resultado debería ser el siguiente:
+Si ahora visitamos nuestra aplicación, e intentamos visitar un board en particular (haciendo click sobre él), el resultado debería ser el siguiente:
 
-![boards-view](https://i.imgur.com/QrIaN99.png)
+![boards-view](https://i.imgur.com/TTexmLB.png)
  
+Ahí se debería observar `BoardId:` seguido del id de dicho board
+
 ### Commit en git
 
 ```bash
