@@ -163,6 +163,10 @@ Finalmente, implementamos el método que realmente agrega la nueva lista a nuest
  class NewList extends Component {
    ...
  
+  toggleComposing = () => {
+    ...
+  }
+
   // ###### Agregar: COMIENZA bloque
   newListNameChange = (e) => {
     this.setState({
