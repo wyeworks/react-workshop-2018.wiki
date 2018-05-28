@@ -2,13 +2,22 @@
 
 Inicializamos el estado del componente `src/components/Board.js`, el cual va a tener el nombre del board y sus listas asociadas:
 
-```diff
-+ constructor(props) {
-+   super(props);
-+   this.state = { name: "", lists: [] };
-+   this.boardId = this.props.match.params.boardId;
-+ }
-```
+```jsx
+import React, { Component } from 'react';
+
+class Board extends Component {
+  // ####### Agregar: COMIENZO bloque
+  constructor(props) {
+    super(props);
+    this.state = { name: "", lists: [] };
+    this.boardId = this.props.match.params.boardId;
+  }
+  // ####### Agregar: FIN bloque
+  
+  render() {
+    return (
+      ...
+ ```
 
 Luego, obtenemos la información del board desde nuestra API, y actualizamos el estado del componente:
 
