@@ -90,6 +90,13 @@ render() {
 }
 ```
 
+Veamos como se ve nuestra aplicación hasta el momento:
+
+![list-creation](https://i.imgur.com/MrtGbRT.png)
+
+NOTA: Deberíamos ver tanto el formulario como el link para agregar nuevas listas :)
+
+
 Ahora, vamos a actualizar nuestro componente para que se muestre o el formulario de agregar una nueva lista, o el link que habilitaría dicho formulario. Para esto, definiremos una propiedad en nuestro componente para indicar si se está agregando o no una nueva lista:
 
 ```jsx
