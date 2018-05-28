@@ -34,6 +34,5 @@ rails --version
     * b. [Formulario de creación de cards](https://github.com/wyeworks/react-workshop-2018/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
     * c. [Guardar la card](https://github.com/wyeworks/react-workshop-2018/wiki/07.c-Guardar-la-card)
 8. [Creación de listas](https://github.com/wyeworks/react-workshop-2018/wiki/08-Creaci%C3%B3n-de-listas)
-10. [Creación de un board](https://github.com/wyeworks/react-workshop-2018/wiki/09-Creaci%C3%B3n-de-un-board)
-11. [Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/10-Agregar-tests)
+[Bonus track: Agregar tests](https://github.com/wyeworks/react-workshop-2018/wiki/Bonus-track:-Agregar-tests)
 
