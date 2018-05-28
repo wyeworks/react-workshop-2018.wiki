@@ -1,4 +1,37 @@
-## Invocamos el futuro componente NewBoard
+## Agregamos el componente NewBoard
+
+Creamos el archivo `src/components/NewBoard.js`, cuyo contenido debería ser el siguiente:
+
+```jsx
+import React, { Component } from 'react';
+
+class NewBoard extends Component {
+  render () {
+    return (
+      <div className="NewBoard-overlay">
+        <div className="NewBoard-box">
+          <form>
+            <div className="NewBoard-tile">
+              <button type="button" className="NewBoard-close-button">
+                <span className="icon-sm icon-close"></span>
+              </button>
+              <div>
+                <input placeholder="Add board title" className="NewBoard-tile-input"/>
+              </div>
+            </div>
+            <button className="NewBoard-tile-btn" type="">Create Board</button>
+          </form>
+        </div>
+      </div>
+    );
+  }
+}
+
+export default NewBoard;
+```
+
+
+## Invocamos el componente NewBoard desde `App.js`:
 
 Editamos el archivo `src/App.js`, importando e invocando el futuro componente. Para ello, definiremos una nueva ruta, en la cual renderizaremos el formulario de creación del board:
 
@@ -36,53 +69,22 @@ Editamos el archivo `src/App.js`, importando e invocando el futuro componente. P
   export default App;
 ```
 
-## Agregamos el componente NewBoard
+Luego, agregamos un `<Link> a la nueva ruta en el `boards.js`:
 
-Creamos el archivo `src/components/NewBoard.js`, cuyo contenido debería ser el siguiente:
-
-```jsx
-import React, { Component } from 'react';
-
-class NewBoard extends Component {
-  render () {
-    return (
-      <div className="NewBoard-overlay">
-        <div className="NewBoard-box">
-          <form>
-            <div className="NewBoard-tile">
-              <button type="button" className="NewBoard-close-button">
-                <span className="icon-sm icon-close"></span>
-              </button>
-              <div>
-                <input placeholder="Add board title" className="NewBoard-tile-input"/>
-              </div>
-            </div>
-            <button className="NewBoard-tile-btn" type="">Create Board</button>
-          </form>
-        </div>
-      </div>
-    );
-  }
-}
-
-export default NewBoard;
-```
-
-Luego, agregamos un enlace a la nueva ruta en el componente `src/components/NewBoardLink.js`:
 
 ```diff
   import React, { Component } from 'react';
-+ import { Link } from 'react-router-dom'
+  import BoardTile from './BoardTile';
++ import { Link } from 'react-router-dom';
 
-  class NewBoardLink extends Component {
+  class Boards extends Component {
     render() {
       return (
+        // ###### Quitar: COMIENZO bloque
         <li className="NewBoardLink">
--         <a className="NewBoardLink-link">
-+         <Link className="NewBoardLink-link" to='/boards/new'>
+          <a className="NewBoardLink-link">
             Create new board…
--         </a>
-+         </Link>
+          </a>
         </li>
       );
     }
@@ -99,51 +101,48 @@ Probamos en el browser:
 
 Actualizamos el componente `src/components/NewBoard.js` para crear un nuevo board en el servidor:
 
-```diff
+```jsx
 import React, { Component } from 'react';
 
 class NewBoard extends Component {
-+  constructor(props) {
-+    super(props);
-+    this.state = {
-+      title: ''
-+    };
-+  }
-+
-+  titleChange = (e) => {
-+    this.setState({
-+      title: e.target.value
-+    });
-+  }
-+
-+  handleSubmit = (e) => {
-+    e.preventDefault();
-+
-+    fetch('/boards', {
-+      method: 'POST',
-+      headers: {
-+        'Accept': 'application/json',
-+        'Content-Type': 'application/json',
-+      },
-+      body: JSON.stringify({
-+        board: {
-+          name: this.state.title
-+        }
-+      }),
-+    }).then((response) => {
-+      if (!response.ok) {
-+        throw Error(response.statusText);
-+      }
-+      return response;
-+    }).then((response) => {
-+      return response.json();
-+    }).then((board) =>{
-+      this.props.history.push(`/boards/${board.id}`);
-+    }).catch((error) => {
-+      console.log(error);
-+    });
-+  }
-+
+  constructor(props) {
+    super(props);
+  
+    this.state = {
+      title: ''
+    };
+  }
+
+  titleChange = (e) => {
+    this.setState({
+      title: e.target.value
+    });
+  }
+
+  handleSubmit = (e) => {
+    e.preventDefault();
+
+    fetch('/boards', {
+      method: 'POST',
+      headers: {
+        'Accept': 'application/json',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        board: {
+          name: this.state.title
+        }
+      }),
+    }).then(res => { res.json() }).then((board) => {
+      this.props.history.push(`/boards/${board.id}`);
+    });
+  }
+```
+
+Ahora actualizamos el render:
+
+```diff
+  ...
   render () {
     return (
       <div className="NewBoard-overlay">
