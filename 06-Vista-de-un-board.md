@@ -103,3 +103,12 @@ git commit -m "Vista de un board"
 ***
 
 [Siguiente: 7. Componentizar las listas](https://github.com/wyeworks/react-workshop-2018/wiki/07-Agregar-el-componente-ListTile)
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard f83c9f0
+```
