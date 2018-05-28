@@ -89,8 +89,8 @@ class ListTile extends Component {
                 )
               })
             }
+            <a className="ListTile-add-card">Add a card…</a>
           </div>
-          <a className="ListTile-add-card">Add a card…</a>
         </div>
       </div>
     );
