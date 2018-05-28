@@ -9,10 +9,10 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 
 Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop. 
 
-Esta máquina contiene ~~Ubuntu 16.04 LTE~~ y todas las herramientas necesarias para trabajar en el workshop.
+Esta máquina contiene todas las herramientas necesarias para trabajar en el workshop.
 
 Para iniciar esta máquina virtual simplemente hay que darle *Start* desde VirtualBox.
-Una vez que Ubuntu haya booteado se corre el siguiente comando desde la terminal que nos indicará la versión de Rails instalada (5.1.1):
+Una vez que haya booteado se corre el siguiente comando desde la terminal que nos indicará la versión de Rails instalada (5.1.1):
 
 ```bash
 rails --version
