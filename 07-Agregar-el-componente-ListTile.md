@@ -129,7 +129,7 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
             <div className="Board-canvas-content">
               {
                 this.state.lists.map((list) => {
-                  return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
+                  return <ListTile key={list.id} id={list.id} name={list.name} boardId={this.boardId} cards={list.cards}/>
                 })
               }
               <div className="NewList">
