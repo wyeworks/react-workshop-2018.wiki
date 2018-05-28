@@ -255,8 +255,8 @@ Para ello, modificaremos nuestras rutas en el archivo `src/App.js` de la siguien
 +             <Route path='/boards/new' component={Boards}/>
               <Route path='/boards/:boardId' component={Board}/>
             </Switch>
++           <Route path='/boards/new' component={NewBoard}/>
           </div>
-+         <Route path='/boards/new' component={NewBoard}/>
         </div>
       </BrowserRouter>
     );
