@@ -25,7 +25,6 @@ rails --version
 1.  [Setup del proyecto](https://github.com/wyeworks/react-workshop-2018/wiki/01-Setup-del-Proyecto)
 2.  [Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/02-Layout-de-la-aplicaci%C3%B3n)
 3.a  [Listado de Boards](https://github.com/wyeworks/react-workshop-2018/wiki/03.a-Listado-de-boards)
-
 3.b  [Obtener datos desde la API](https://github.com/wyeworks/react-workshop-2018/wiki/03.b-Obtener-datos-desde-la-API)        
 4. [Creación del componente BoardTile](https://github.com/wyeworks/react-workshop-2018/wiki/04-Creaci%C3%B3n-del-componente-BoardTile)
 5.  [Navegación](https://github.com/wyeworks/react-workshop-2018/wiki/05-Navegaci%C3%B3n)
