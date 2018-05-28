@@ -26,15 +26,17 @@ global.shallow = shallow;
 
 # Mockeamos el backend
 Editamos el archivo `tests_setup.js` mockeando el `fetch` de la siguiente manera:
-```diff
+```jsx
 Enzyme.configure({ adapter: new Adapter() });
 
 global.shallow = shallow;
-+ const boardsFetch = Promise.resolve({
-+   json: () => Promise.resolve([{ id: 1, name: 'Board1' }, { id: 2, name: 'Board2' }]),
-+ });
-+
-+ global.fetch = () => boardsFetch;
+// ####### Agregar: COMIENZO bloque
+const boardsFetch = Promise.resolve({
+  json: () => Promise.resolve([{ id: 1, name: 'Board1' }, { id: 2, name: 'Board2' }]),
+});
+
+global.fetch = () => boardsFetch;
+// ####### Agregar: FIN bloque
 ```
 
 Ahora vamos a editar `src/App.test.js` para que utilice nuestro nuevo `fetch`. Para ello, reemplazamos su contenido por lo siguiente:
@@ -90,35 +92,37 @@ Ahora, vamos a verificar que se renderizan los componentes correctos. Editamos `
 ```
 
 Agregamos el test:
-```diff
-+describe('components rendered', () => {
-+  let wrapper;
-+  beforeEach(() => {
-+    wrapper = mount(
-+      <MemoryRouter initialEntries={[ '/' ]}>
-+        <Boards/>
-+      </MemoryRouter>
-+    );
-+  });
-+
-+  it('renders one BoardTile component for each board', () => {
-+    expect(wrapper.find(Boards)).toHaveLength(1);
-+
-+    setImmediate(() => {
-+      wrapper.update();
-+      expect(wrapper.find(BoardTile)).toHaveLength(2);
-+    });
-+  });
-+});
+```jsx
+// ####### Agregar: COMIENZO bloque
+describe('components rendered', () => {
+  let wrapper;
+  beforeEach(() => {
+    wrapper = mount(
+      <MemoryRouter initialEntries={[ '/' ]}>
+        <Boards/>
+      </MemoryRouter>
+    );
+  });
+
+  it('renders one BoardTile component for each board', () => {
+    expect(wrapper.find(Boards)).toHaveLength(1);
+
+    setImmediate(() => {
+      wrapper.update();
+      expect(wrapper.find(BoardTile)).toHaveLength(2);
+    });
+  });
+});
+// ####### Agregar: FIN bloque
 ```
 
 También vamos a necesitar editar `tests_setup.js`:
 ```diff
 -import Enzyme, { shallow } from 'enzyme';
 +import Enzyme, { shallow, mount } from 'enzyme';
- import Adapter from 'enzyme-adapter-react-16';	 import Adapter from 'enzyme-adapter-react-16';
+ import Adapter from 'enzyme-adapter-react-16';
  	 
- Enzyme.configure({ adapter: new Adapter() });	 Enzyme.configure({ adapter: new Adapter() });
+ Enzyme.configure({ adapter: new Adapter() });
  global.shallow = shallow;
 +global.mount = mount;
 ```
