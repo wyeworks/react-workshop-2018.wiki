@@ -129,7 +129,7 @@ También vamos a necesitar editar `tests_setup.js`:
 
 Ahora corremos los tests nuevamente y vemos que pasan:
 
-![wye-trello-tests-2](https://i.imgur.com/8D2q0Ur.png)
+![wye-trello-tests-2](https://i.imgur.com/3BM300I.png)
 
 ### Commit en git
 
