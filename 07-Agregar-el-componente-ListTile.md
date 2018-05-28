@@ -60,54 +60,6 @@ Sustituímos el nombre del board utilizando el estado que seteamos previamente a
           </div>
 ```
 
-## Invocamos el futuro componente ListTile
-
-Editamos el archivo `src/components/Board.js`, invocando el futuro componente. Para esto, primero debemos importar el componente:
-
-```diff
-  import React, { Component } from 'react';
-+ import ListTile from './ListTile';
-```
-
-Y luego, lo invocamos, pasándole el nombre de cada board en particular:
-
-```diff
-<div className="Board-canvas">
-  <div className="Board-canvas-content">
-+   {
-+     this.state.lists.map((list) => {
-+       return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
-+     })
-+   }
--   <div className="ListTile">
--     <div className="ListTile-content">
--       <div className="ListTile-header">
--         <div className="ListTile-header-title">
--           To Do
--         </div>
--       </div>
--       <div className="ListTile-cards">
--         <div className="CardTile">
--           <div className="CardTile-details">
--             <span className="CardTile-title">Create Wiki</span>
--            </div>
--         </div>
--         <div className="CardTile">
--           <div className="CardTile-details">
--             <span className="CardTile-title">Setup VM</span>
--           </div>
--         </div>
--       </div>
--       <a className="ListTile-add-card">Add a card…</a>
--     </div>
--   </div>
-    <div className="NewList">
-      <a className="NewList-placeholder">Add a list…</a>
-    </div>
-  </div>
-</div>
-```
-
 ## Agregamos el componente ListTile
 
 Creamos el archivo `src/components/ListTile.js`, cuyo contenido debería ser el siguiente:
@@ -126,16 +78,17 @@ class ListTile extends Component {
             </div>
           </div>
           <div className="ListTile-cards">
-            <div className="CardTile">
-              <div className="CardTile-details">
-                <span className="CardTile-title">Create Wiki</span>
-              </div>
-            </div>
-            <div className="CardTile">
-              <div className="CardTile-details">
-                <span className="CardTile-title">Setup VM</span>
-              </div>
-            </div>
+            {
+              this.props.cards.map((card) => {
+                return (
+                  <div className="CardTile" key={card.id}>
+                    <div className="CardTile-details">
+                      <span className="CardTile-title">{card.text}</span>
+                    </div>
+                  </div>
+                )
+              })
+            }
           </div>
           <a className="ListTile-add-card">Add a card…</a>
         </div>
@@ -145,6 +98,32 @@ class ListTile extends Component {
 }
 
 export default ListTile;
+```
+
+## Invocamos el componente ListTile
+
+Editamos el archivo `src/components/Board.js`, invocando el componente. Para esto, primero debemos importarlo:
+
+```diff
+  import React, { Component } from 'react';
++ import ListTile from './ListTile';
+```
+
+Y luego, lo invocamos, pasándole el nombre de cada board en particular:
+
+```diff
+<div className="Board-canvas">
+  <div className="Board-canvas-content">
+    {
+      this.state.lists.map((list) => {
+        return <ListTile id={list.id} name={list.name} key={list.id} boardId={this.boardId} cards={list.cards}/>
+      })
+    }
+    <div className="NewList">
+      <a className="NewList-placeholder">Add a list…</a>
+    </div>
+  </div>
+</div>
 ```
 
 Probamos en el browser:
