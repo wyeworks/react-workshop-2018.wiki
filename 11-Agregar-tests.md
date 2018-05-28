@@ -109,14 +109,6 @@ Agregamos el test:
 +      expect(wrapper.find(BoardTile)).toHaveLength(2);
 +    });
 +  });
-+
-+  it('renders one NewBoardLink component', () => {
-+    expect(wrapper.find(Boards)).toHaveLength(1);
-+
-+    setImmediate(() => {
-+      expect(wrapper.find(NewBoardLink)).toHaveLength(1);
-+    });
-+  });
 +});
 ```
 
@@ -127,7 +119,7 @@ También vamos a necesitar editar `tests_setup.js`:
  import Adapter from 'enzyme-adapter-react-16';	 import Adapter from 'enzyme-adapter-react-16';
  	 
  Enzyme.configure({ adapter: new Adapter() });	 Enzyme.configure({ adapter: new Adapter() });
- global.shallow = shallow;	 global.shallow = shallow;
+ global.shallow = shallow;
 +global.mount = mount;
 ```
 
