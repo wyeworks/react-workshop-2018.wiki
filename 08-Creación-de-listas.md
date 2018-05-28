@@ -209,7 +209,7 @@ Por último actualizamos la función render para manejar el submit del formulari
      return (
        <div className="NewList">
          {
-           this.state.addingList ?
+           this.state.composing ?
              <div className="NewList-adding-list">
 -              <form>
 +              <form onSubmit={this.handleSubmit}>
