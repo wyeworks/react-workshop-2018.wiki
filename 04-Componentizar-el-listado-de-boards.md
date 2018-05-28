@@ -48,24 +48,24 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 <ul className="Boards-list-container">
   {
     this.state.boards.map((board) => {
-       // ######## Agregar: COMIENZO bloque
-       return <BoardTile name={board.name} id={board.id} key={board.id} />
-       // ######## Agregar: FIN bloque
+      // ######## Agregar: COMIENZO bloque
+      return <BoardTile name={board.name} id={board.id} key={board.id} />
+      // ######## Agregar: FIN bloque
 
-       // ######## Quitar: COMIENZO bloque
-       return (
-         <li className="BoardTile" key={board.id}>
-           <a className="BoardTile-link">
-             <span className="BoardTile-fade"></span>
-             <span className="BoardTile-details">
-               <span className="BoardTile-details-name">
-                 {board.name}
-               </span>
-             </span>
-           </a>
-         </li>
-       )
-       // ######## Quitar: FIN bloque
+      // ######## Quitar: COMIENZO bloque
+      return (
+        <li className="BoardTile" key={board.id}>
+          <a className="BoardTile-link">
+            <span className="BoardTile-fade"></span>
+            <span className="BoardTile-details">
+              <span className="BoardTile-details-name">
+                {board.name}
+              </span>
+            </span>
+          </a>
+        </li>
+      )
+      // ######## Quitar: FIN bloque
 
     })
   }
@@ -75,56 +75,6 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
     </a>
   </li>
 </ul>
-```
-
-## Invocamos el futuro componente NewBoardLink
-
-Editamos el archivo `src/components/Boards.js`, invocando el componente que nos permitirá ir al formulario de creación de boards. Para esto, primero debemos importar el componente:
-
-```diff
-  import React, { Component } from 'react';
-  import BoardTile from './BoardTile';
-+ import NewBoardLink from './NewBoardLink';
-```
-
-Y luego, lo invocamos:
-
-```diff
-<ul className="Boards-list-container">
-  {
-    this.state.boards.map((board) => {
-      return <BoardTile name={board.name} id={board.id} key={board.id} />
-    })
-  }
-+  <NewBoardLink/>
--  <li className="NewBoardLink">
--    <a className="NewBoardLink-link">
--      Create new board…
--    </a>
--  </li>
-</ul>
-```
-
-## Agregamos el componente NewBoardLink
-
-Finalmente, creamos el archivo `src/components/NewBoardLink.js`, cuyo contenido debería ser el siguiente:
-
-```jsx
-import React, { Component } from 'react';
-
-class NewBoardLink extends Component {
-  render() {
-    return (
-      <li className="NewBoardLink">
-        <a className="NewBoardLink-link">
-          Create new board…
-        </a>
-      </li>
-    );
-  }
-}
-
-export default NewBoardLink;
 ```
 
 Probamos en el browser:
