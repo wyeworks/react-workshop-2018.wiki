@@ -143,3 +143,12 @@ Ahora corremos los tests nuevamente y vemos que pasan:
 git add -A
 git commit -m "Testing"
 ```
+
+```bash
+# Agregar el remote si no se hizo antes
+git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git fetch origin
+# Fin paso opcional
+
+git reset --hard c384cf3
+```
