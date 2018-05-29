@@ -43,8 +43,4 @@ git add .
 git commit -m "Setup del proyecto"
 ```
 
-***
-
-NOTA: Si no pudiste ejecutar el paso satisfactoriamente, te damos la posibilidad de ponerte al día en el código ejecutando desde la consola: `PULL DEL TAG`. Asegurate de no tener ningún cambio sin guardar.
-
 [Siguiente: 2. Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/02-Layout-de-la-aplicaci%C3%B3n)
